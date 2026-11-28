@@ -1,5 +1,6 @@
 name: Update PHP SDK Libaray Packagist
-
+on:
+  workflow_dispatch:
 # on:
 #   push:
 #     tags:
