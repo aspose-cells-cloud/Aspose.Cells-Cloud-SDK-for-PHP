@@ -163,3 +163,7 @@ The Aspose.Cells Cloud SDK is available in multiple popular programming language
 [![Ruby](https://img.shields.io/badge/Ruby-CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-ruby) [![Ruby](https://img.shields.io/badge/Gem-aspose__cells__cloud-red?logo=ruby&style=for-the-badge)](https://rubygems.org/gems/aspose_cells_cloud)
 
 ## [Release History](CHANGELOG.md)
+
+We’re excited to announce the release of version 26.12.2 of the PHP SDK, bringing incremental improvements and updates to ensure continued stability and compatibility. This release focuses on refining core request handling components, specifically updating the CodegenSpecRequest and SpecRequest classes to align with the latest API specifications and best practices.
+
+As always, we recommend upgrading to this latest version to benefit from the latest enhancements and maintain seamless integration with the Aspose.Cells Cloud service. The full details of changes are documented in the updated CHANGELOG.md file, which provides a clear and concise summary of all modifications included in this release.

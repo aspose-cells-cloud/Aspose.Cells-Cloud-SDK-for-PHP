@@ -1,5 +1,11 @@
 # Release History Version
 
+
+## 26.12.2
+
+- Updated `lib/Aspose/Cells/Cloud/Request/CodegenSpecRequest.php`
+- Updated `lib/Aspose/Cells/Cloud/Request/SpecRequest.php`
+
 ## Features & Enhancements in Version v26.10
 
 | **Summary**                                                                                                  | **Category** |
